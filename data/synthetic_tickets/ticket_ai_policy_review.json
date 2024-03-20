@@ -1,0 +1,8 @@
+{
+  "ticket_id": "SYN-AI-001",
+  "title": "Review AI-generated client response before sending",
+  "description": "A support team needs a synthetic AI-generated response reviewed against the enterprise AI response policy before it is shared externally.",
+  "requester_role": "support_lead",
+  "urgency": "medium"
+}
+

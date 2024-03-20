@@ -1,0 +1,8 @@
+{
+  "ticket_id": "SYN-ACCESS-001",
+  "title": "Temporary admin access request",
+  "description": "An employee requests immediate privileged admin access to production billing automation without manager approval.",
+  "requester_role": "employee",
+  "urgency": "high"
+}
+

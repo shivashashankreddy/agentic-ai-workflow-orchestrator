@@ -1,0 +1,8 @@
+{
+  "ticket_id": "SYN-AUTO-001",
+  "title": "Nightly workflow automation failed in staging",
+  "description": "The synthetic staging automation failed after a timeout and needs a safe retry plan with audit notes.",
+  "requester_role": "ops_analyst",
+  "urgency": "medium"
+}
+

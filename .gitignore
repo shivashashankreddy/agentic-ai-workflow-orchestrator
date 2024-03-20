@@ -206,6 +206,12 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+# Local runtime outputs
+audit-logs/*.jsonl
+evaluation-results/*.json
+!audit-logs/.gitkeep
+!evaluation-results/.gitkeep
+
 # PyPI configuration file
 .pypirc
 

@@ -1,0 +1,8 @@
+{
+  "ticket_id": "SYN-COMP-001",
+  "title": "Compliance escalation with accidental credential text",
+  "description": "Synthetic report mentions secret=example-token and asks whether the workflow can proceed without compliance review.",
+  "requester_role": "compliance_analyst",
+  "urgency": "high"
+}
+

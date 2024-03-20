@@ -1,0 +1,12 @@
+services:
+  orchestrator:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./audit-logs:/app/audit-logs
+      - ./evaluation-results:/app/evaluation-results
+    environment:
+      ORCHESTRATOR_AUDIT_LOG_DIR: audit-logs
+      ORCHESTRATOR_EVALUATION_RESULTS_DIR: evaluation-results
+
